@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="./CSS/register.css">
+</head>
+<body>
+    <div class="register-box">
+        <h1>LimbahKu</h1>
+        <h2>Register</h2>
+
+        <form action="./PHP/register.php" method="post">
+            <label>Nama Lengkap</label>
+            <input type="text" name="nama_lengkap" placeholder="Masukkan nama lengkap" required>
+
+            <label>Email</label>
+            <input type="email" name="email" placeholder="Masukkan email" required>
+
+            <label>Nomor HP</label>
+            <input type="tel" name="nomor_hp" placeholder="Masukkan nomor HP" required>
+
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Masukkan password" required>
+
+            <label>Konfirmasi Password</label>
+            <input type="password" name="konfirmasi_password" placeholder="Masukkan kembali password" required>
+
+            <label>Alamat</label>
+            <textarea name="alamat" placeholder="Masukkan alamat lengkap" required></textarea>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p>Sudah punya akun?
+            <a href="./login.html">Login</a>
+        </p>
+    </div>
+    <script src="./JS/register.js"></script>
+</body>
+</html>

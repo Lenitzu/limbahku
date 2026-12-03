@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    color: #2e7d32;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #2e7d32;
+}
+
+/* MAIN */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px 30px;
+}
+
+/* JUDUL */
+.judul {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.judul span {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.judul h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.judul p {
+    line-height: 1.6;
+}
+
+/* SECTION */
+.informasi,
+.bahaya,
+.cara {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+.informasi h2,
+.bahaya h2,
+.cara h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+.informasi p {
+    line-height: 1.6;
+}
+
+/* CONTOH */
+.contoh {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.contoh div {
+    flex: 1;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 8px;
+}
+
+.contoh h3 {
+    margin-bottom: 10px;
+}
+
+/* BAHAYA */
+.card-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
+/* CARA */
+.cara ol {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-top: 1px solid #ddd;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .judul h2 {
+        font-size: 30px;
+    }
+
+    .contoh,
+    .card-container {
+        flex-direction: column;
+    }
+}

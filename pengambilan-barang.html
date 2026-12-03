@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengambilan Barang</title>
+    <link rel="stylesheet" href="./CSS/pengambilan-barang.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>LimbahKu</h1>
+        <nav>
+            <a href="./home.html">Home</a>
+            <a href="./informasi.html">Informasi</a>
+            <a href="./profile.html">Profile</a>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+        <section class="pengambilan">
+            <h2>Pengambilan Barang</h2>
+            <p>
+                Ajukan pengambilan barang elektronik bekas
+                melalui LimbahKu.
+            </p>
+            <form>
+                <!-- JENIS BARANG -->
+                <label>Jenis Barang</label>
+                <select required>
+                    <option value="">Pilih jenis barang</option>
+                    <option>Handphone</option>
+                    <option>Laptop</option>
+                    <option>Komputer</option>
+                    <option>Televisi</option>
+                    <option>Barang Elektronik Lainnya</option>
+                </select>
+
+                <!-- JUMLAH -->
+                <label>Jumlah Barang</label>
+                <input
+                    type="number"
+                    placeholder="Masukkan jumlah barang"
+                    min="1"
+                    required>
+
+                <!-- KONDISI BARANG -->
+                <label>Kondisi Barang</label>
+                <textarea
+                    placeholder="Jelaskan kondisi barang, contoh: masih menyala, rusak, layar pecah, dll."
+                    required>
+                </textarea>
+
+                <!-- FOTO BARANG -->
+                <label>Foto Barang</label>
+                <input
+                    type="file"
+                    accept="image/*"
+                    required>
+
+                <p class="keterangan">
+                    Upload foto barang yang akan diambil.
+                </p>
+
+                <!-- ALAMAT -->
+                <label>Alamat Pengambilan</label>
+                <textarea
+                    placeholder="Masukkan alamat lengkap"
+                    required>
+                </textarea>
+
+                <!-- TANGGAL -->
+                <label>Tanggal Pengambilan</label>
+                <input
+                    type="date"
+                    required>
+
+                <!-- WAKTU -->
+                <label>Waktu Pengambilan</label>
+                <input
+                    type="time"
+                    required>
+
+                <!-- CATATAN -->
+                <label>Catatan</label>
+                <textarea
+                    placeholder="Masukkan catatan jika diperlukan">
+                </textarea>
+
+                <!-- BUTTON -->
+                <button type="submit">
+                    Ajukan Pengambilan
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 LimbahKu. Semua hak dilindungi.</p>
+    </footer>
+    <script src="./JS/pengambilan-barang.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - LimbahKu</title>
+    <link rel="stylesheet" href="./CSS/login.css">
+</head>
+<body>
+    <div class="login-box">
+        <h1>LimbahKu</h1>
+        <img src="./Logo LimbahKu.png" alt="Logo LimbahKu">
+        <h2>Login</h2>
+
+        <form action="./PHP/login.php" method="post">
+            <label>Email</label>
+            <input type="email" name="email" placeholder="Masukkan email">
+
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Masukkan password">
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p>Belum punya akun?
+            <a href="./register.html">Register</a>
+        </p>
+    </div>
+
+    <script src="./JS/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    color: #2e7d32;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #2e7d32;
+}
+
+/* MAIN */
+main {
+    min-height: calc(100vh - 140px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+/* KONFIRMASI */
+.konfirmasi {
+    width: 450px;
+    padding: 40px 30px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.konfirmasi h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+.konfirmasi p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.button-container a {
+    width: 120px;
+    padding: 11px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.batal {
+    background: #ddd;
+    color: #333;
+}
+
+.batal:hover {
+    background: #ccc;
+}
+
+.yakin {
+    background: #2e7d32;
+    color: white;
+}
+
+.yakin:hover {
+    background: #256628;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-top: 1px solid #ddd;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .konfirmasi {
+        width: 100%;
+        max-width: 450px;
+    }
+}

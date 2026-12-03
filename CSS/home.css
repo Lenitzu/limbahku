@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    color: #2e7d32;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #2e7d32;
+}
+
+/* MAIN */
+main {
+    min-height: calc(100vh - 140px);
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 40px;
+}
+
+.hero-text {
+    width: 55%;
+}
+
+.hero-text span {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.hero-text h2 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.hero-text p {
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* TOMBOL */
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #2e7d32;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background: #256628;
+}
+
+/* TOMBOL PENGAMBILAN */
+.button-pengambilan {
+    display: block;
+    width: 400px;
+    margin: 25px auto 0;
+    padding: 22px;
+    background: #2e7d32;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.button-pengambilan:hover {
+    background: #256628;
+}
+
+/* IMAGE */
+.hero-image {
+    width: 35%;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 250px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-top: 1px solid #ddd;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-text h2 {
+        font-size: 32px;
+    }
+
+    .button-pengambilan {
+        width: 300px;
+        margin: 25px auto 0;
+        font-size: 20px;
+    }
+
+    .hero-image {
+        margin-top: 40px;
+    }
+}
